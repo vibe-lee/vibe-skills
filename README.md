@@ -10,6 +10,18 @@ Portable AI agent skills. Each skill is a folder with its own `SKILL.md`, README
 
 ## Install a skill
 
+### GitHub CLI
+
+With [GitHub CLI 2.90.0 or later](https://cli.github.com/manual/gh_skill_install), install the first skill directly from this repository:
+
+```bash
+gh skill install vibe-lee/vibe-skills skill-writer/SKILL.md --agent codex --scope user
+```
+
+Change `codex` to another [supported agent](https://cli.github.com/manual/gh_skill_install) and use `--scope project` to install only in the current project. This command installs from GitHub; it does not require a marketplace listing. `gh skill` is in preview, so the manual instructions below remain available.
+
+### Manual installation
+
 1. Download or clone this repository.
 2. Choose a skill from the table above. Keep its complete folder together, including `SKILL.md` and any `references/`, `scripts/`, or `assets/` files.
 3. Copy that folder into a skills directory for your platform. For example, a Codex project install of `skill-writer` ends at `.agents/skills/skill-writer/SKILL.md`.
