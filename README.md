@@ -1,24 +1,63 @@
 # vibe-skills
 
-Portable AI agent skills. Each skill is a folder with its own `SKILL.md`, README, and any resources it needs. The instructions use the open [Agent Skills format](https://agentskills.io/specification); discovery and tool access depend on the app running the model.
+Portable AI agent skills for everyday tasks and skill authoring. Each skill is a folder with its own `SKILL.md`, README, and any resources it needs. The instructions use the open [Agent Skills format](https://agentskills.io/specification); discovery and tool access depend on the app running the model.
 
 ## Skills
+
+### Communication and meetings
+
+| Skill | What it does |
+|---|---|
+| [message-rewriter](message-rewriter/README.md) | Clarify a draft while preserving facts and tone. |
+| [difficult-conversation-planner](difficult-conversation-planner/README.md) | Prepare respectful talking points and boundaries. |
+| [meeting-notes-to-actions](meeting-notes-to-actions/README.md) | Extract decisions, tasks, and open questions. |
+| [inbox-to-action-plan](inbox-to-action-plan/README.md) | Turn supplied messages into prioritized actions. |
+
+### Documents and decisions
+
+| Skill | What it does |
+|---|---|
+| [document-explainer](document-explainer/README.md) | Explain a document in plain language. |
+| [form-completion-guide](form-completion-guide/README.md) | Prepare accurate form answers from supplied facts. |
+| [decision-comparison](decision-comparison/README.md) | Compare options against the user's priorities. |
+
+### Planning and purchases
+
+| Skill | What it does |
+|---|---|
+| [weekly-plan-builder](weekly-plan-builder/README.md) | Build a realistic week from commitments and tasks. |
+| [purchase-comparison](purchase-comparison/README.md) | Compare products for a budget and use case. |
+| [trip-itinerary-builder](trip-itinerary-builder/README.md) | Plan a trip around dates, pace, and logistics. |
+| [expense-organizer](expense-organizer/README.md) | Categorize transactions and summarize spending. |
+
+### Learning and career
+
+| Skill | What it does |
+|---|---|
+| [learning-plan-builder](learning-plan-builder/README.md) | Build learning milestones and practice. |
+| [study-notes-to-quiz](study-notes-to-quiz/README.md) | Create source-grounded study questions. |
+| [resume-tailor](resume-tailor/README.md) | Align a truthful resume to a job. |
+| [interview-practice](interview-practice/README.md) | Run a role-specific mock interview. |
+
+### Skill authoring
 
 | Skill | What it does |
 |---|---|
 | [skill-writer](skill-writer/README.md) | Creates, reviews, and improves reusable Agent Skills. |
 
+Each skill README describes its inputs, output, optional connections, and chat fallback. Its `examples.md` includes two requests that should activate it, a nearby request that should not, and a safety example where needed. Examples are review cases, not claims of live client testing.
+
 ## Install a skill
 
 ### GitHub CLI
 
-With [GitHub CLI 2.90.0 or later](https://cli.github.com/manual/gh_skill_install), install the first skill directly from this repository:
+With [GitHub CLI 2.90.0 or later](https://cli.github.com/manual/gh_skill_install), install a skill directly from this repository. For example:
 
 ```bash
 gh skill install vibe-lee/vibe-skills skill-writer/SKILL.md --agent codex --scope user
 ```
 
-Change `codex` to another [supported agent](https://cli.github.com/manual/gh_skill_install) and use `--scope project` to install only in the current project. This command installs from GitHub; it does not require a marketplace listing. `gh skill` is in preview, so the manual instructions below remain available.
+Replace `skill-writer` with another folder name from the table. Change `codex` to another [supported agent](https://cli.github.com/manual/gh_skill_install) and use `--scope project` to install only in the current project. This command installs from GitHub; it does not require a marketplace listing. `gh skill` is in preview, so the manual instructions below remain available.
 
 ### Manual installation
 
