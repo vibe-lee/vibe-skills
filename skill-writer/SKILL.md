@@ -32,4 +32,4 @@ For current format constraints and source links, read [references/agent-skills.m
 
 ## Deliver
 
-Provide the completed skill files or a reviewable patch, a short explanation of when it activates, test outcomes and limits, and any sources used for changing facts. Give each skill a self-contained README with verified setup details for supported coding agents and chat apps, plus a plain-chat fallback. Explain the difference between model-agnostic instructions and host support for discovery, tools, and permissions. Do not publish or make a repository public unless the user has authorized that action.
+Provide the completed skill files or a reviewable patch, a short explanation of when it activates, test outcomes and limits, and any sources used for changing facts. In a multi-skill repository, put shared platform installation steps in its root README and link there from each skill's README. Keep skill-specific requirements and fallback in the skill folder. Explain the difference between model-agnostic instructions and host support for discovery, tools, and permissions. Do not publish or make a repository public unless the user has authorized that action.
